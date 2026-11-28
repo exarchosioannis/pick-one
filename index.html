@@ -103,7 +103,7 @@
         function updateStatus() {
             const n = Object.keys(touches).length;
             if (winnerId) {
-                statusEl.textContent = "Winner selected!";
+                statusEl.textContent = "";
             } else if (n === 0) {
                 statusEl.textContent = "Tap to start a new round.";
             } else if (n === 1) {
@@ -223,7 +223,6 @@
                         ctx.textAlign = "center";
                         ctx.textBaseline = "bottom";
                         ctx.fillStyle = "rgba(255,255,255,0.95)";
-                        ctx.fillText("WINNER", x, y - r - 22);
 
                     } else {
                         ctx.beginPath();

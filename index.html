@@ -186,8 +186,8 @@
                 const t = ts / 1000;
                 ids.forEach((id, i) => {
                     const { x, y } = touches[id];
-                    const base = 45;
-                    const r = base + Math.sin(t * 4 + i) * 6;
+                    const base = 60;
+                    const r = base + Math.sin(t * 4 + i) * 15;
 
                     ctx.beginPath();
                     ctx.arc(x, y, r, 0, Math.PI * 2);
